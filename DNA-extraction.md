@@ -1,5 +1,6 @@
 Soltis Lab CTAB DNA Extraction Protocol (Reference: Doyle & Doyle, 1987; and Cullings 1992) Revised for fresh tissue, November 27, 2013
-1. Prepare CTAB buffer, use within 2-3 days, store capped: Add polyvinylpyrrolidone (Fisher Cat#: BP431-500) and β-mercaptoethanol (Fisher Cat#: BP176-100) and stir to dissolve right before starting extractions:
+1. Prepare CTAB buffer, use within 2-3 days, store capped: 
+Add polyvinylpyrrolidone (Fisher Cat#: BP431-500) and β-mercaptoethanol (Fisher Cat#: BP176-100) and stir to dissolve right before starting extractions:
 
 | CTAB | PVP  | B-merc |
 |------|------|--------|
@@ -41,27 +42,33 @@ contaminants.)
 24. **Resuspend** samples with **200 μl of TE buffer (or ddH2O)**. Allow to resuspend overnight in refrigerator before running a test gel using 4 μl of the DNA.
 
 ## DNA Extraction Stocks
-CTAB: for 1L of CTAB buffer 100 ml of 1 M Tris, pH 8.0
-280 ml of 5 M NaCl
-40 ml of 0.5 M EDTA
-20 g of CTAB (Cetyltrimethyl ammonium bromide, Amresco cat#:0833-1Kg)
-TE buffer: [Final]
-10 mM 1 mM
-for 1L use:
-10 ml of 1 M Tris, pH 8.0 2 ml of 0.5 M EDTA
-1 M Tris, pH 8.0: for 1 L
-121.1 g Tris (Fisher Cat#: BP152-5)
-700 ml ddHO
-Dissolve tris and bring to 900 ml.
-pH to 8.0 with concentrated HCl (will need ~50ml) Bring to 1 L.
-0.5 M EDTA pH 8.0: for 1 L
-186.12 g of EDTA (Fisher Cat#: BP120-1)
-750 ml ddH2O
-Add about 20 g of NaOH pellets
-Slowly add more NaOH until pH is 8.0, EDTA will not dissolve until the pH is near 8.0.
-5 M NaCl: for 1 L
-292.2 g of NaCl (Fisher Cat#: BP358-10) 700 ml ddH2O
-Dissolve and bring to 1 L.
-References
+**CTAB:** for 1L of CTAB buffer 
+   * 100 ml of 1 M Tris, pH 8.0
+   * 280 ml of 5 M NaCl
+   * 40 ml of 0.5 M EDTA
+   *20 g of CTAB (Cetyltrimethyl ammonium bromide, Amresco cat#:0833-1Kg)
+
+**TE buffer:** [Final] for 1L use:
+   *10 mM 1 mM          10 ml of 1 M Tris, pH 8.0 
+   * 2 ml of 0.5 M EDTA
+
+**1 M Tris, pH 8.0:** for 1 L
+   * 121.1 g Tris (Fisher Cat#: BP152-5)
+   * 700 ml ddHO
+   * Dissolve tris and bring to 900 ml.
+   * pH to 8.0 with concentrated HCl (will need ~50ml) 
+   * Bring to 1 L.
+**0.5 M EDTA pH 8.0:** for 1 L
+   * 186.12 g of EDTA (Fisher Cat#: BP120-1)
+   * 750 ml ddH2O
+   * Add about 20 g of NaOH pellets
+   * Slowly add more NaOH until pH is 8.0, EDTA will not dissolve until the pH is near 8.0.
+**5 M NaCl:** for 1 L
+   * 292.2 g of NaCl (Fisher Cat#: BP358-10) 
+   * 700 ml ddH2O
+   *Dissolve and bring to 1 L.
+**References**
+
 Cullings, K.W. 1992. Design and testing of a plant-specific PCR primer for ecological and evolutionary studies. Molecular Ecology 1:233-240.
+
 Doyle, J.J. and J.L. Doyle. 1987. A rapid DNA isolation procedure for small quantities of fresh leaf tissue. Phytochemistry Bulletin 19:11-15.
