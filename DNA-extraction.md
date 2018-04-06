@@ -48,8 +48,9 @@ contaminants.)
    * 40 ml of 0.5 M EDTA
    *20 g of CTAB (Cetyltrimethyl ammonium bromide, Amresco cat#:0833-1Kg)
 
-**TE buffer:** [Final] for 1L use:
-   *10 mM 1 mM          10 ml of 1 M Tris, pH 8.0 
+**TE buffer:** 
+   * [Final] for 1L use:
+   * 10 mM 1 mM          10 ml of 1 M Tris, pH 8.0 
    * 2 ml of 0.5 M EDTA
 
 **1 M Tris, pH 8.0:** for 1 L
