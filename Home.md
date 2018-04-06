@@ -1,3 +1,3 @@
-Welcome to the Visger_protocols wiki!
+Welcome to the Visger lab wiki!
 
 Use the side bar to view different protocols
