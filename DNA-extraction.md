@@ -58,15 +58,18 @@ contaminants.)
    * Dissolve tris and bring to 900 ml.
    * pH to 8.0 with concentrated HCl (will need ~50ml) 
    * Bring to 1 L.
+
 **0.5 M EDTA pH 8.0:** for 1 L
    * 186.12 g of EDTA (Fisher Cat#: BP120-1)
    * 750 ml ddH2O
    * Add about 20 g of NaOH pellets
    * Slowly add more NaOH until pH is 8.0, EDTA will not dissolve until the pH is near 8.0.
+
 **5 M NaCl:** for 1 L
    * 292.2 g of NaCl (Fisher Cat#: BP358-10) 
    * 700 ml ddH2O
    *Dissolve and bring to 1 L.
+
 **References**
 
 Cullings, K.W. 1992. Design and testing of a plant-specific PCR primer for ecological and evolutionary studies. Molecular Ecology 1:233-240.
