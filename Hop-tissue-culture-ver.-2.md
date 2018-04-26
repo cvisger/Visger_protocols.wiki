@@ -18,7 +18,7 @@
 
 ## Supplies
 
-### Tissue culture media (based on Roy et al., 2001)
+### Tissue culture media (based on Roy et al., 2001) -- hormones should be filter sterilized and added after autoclaving.
 
 * Stage one media for establishing explants
 
