@@ -1,0 +1,66 @@
+# Tissue Culture of Hops
+
+## Laminar Flow hood use
+### Prior to use:
+  * sign up for date/time on CIMERA site
+* Ensure
+* Run UV light for ~20 minutes
+* Turn on blower and open sash
+* Wipe down all surfaces with 70% EtOH
+  * Wipe down all equipment with 70% EtOH and move into hood
+
+### After use:
+
+* Wipe down with 70% EtOH
+* Close sash
+* Turn off blower
+* Turn on UV light (use timer)
+
+## Supplies
+
+### Tissue culture media (based on Roy et al., 2001)
+
+* Stage one media for establishing explants
+
+  ``` MS salts (phylotech M519) supplemented with 0.57 um Indole-3-acetic acid (IAA), 2.22 uM Benzylaminopurine (BA), 3% sucrose (w/v), and 0.7 agar (w/v) -- adjusted to 5.8ph  ```
+
+Pour into sterile round bottom tubes
+
+* Stage two media for shoot/node multiplication (after shoots appear from stage one) -- can be repeated
+
+  ```MS salts (phylotech M519) supplemented with 0.57 uM IAA, 2.27 uM Thidiazuron (TDZ), 3% sucrose (w/v), and 0.7 agar (w/v) -- adjusted to 5.8ph```
+
+Pour into sterile magenta boxes
+
+* Stage three media elongation (2-3 weeks prior to rooting)
+
+  ```MS salts (phylotech M519) supplemented with 2% sucrose (w/v), and 0.7 agar (w/v) -- adjusted to 5.8ph```
+Pour into sterile magenta boxes
+
+* Stage four media Rooting 
+
+  ```Half strength MS salts (phylotech M519) supplemented with 5.71 uM IAA, 4.9 uM Indolebutyric acid (IBA), 2% sucrose (w/v), and 0.7 agar (w/v) -- adjusted to 5.8ph```
+Pour into sterile magenta boxes
+
+* Media for inducing polyploidy 
+
+  ```liquid MS medium containing 2% glucose and filter-sterilized colchicine at concentration of 0.05%```
+
+
+### Sterile transfer Supplies
+* Forceps
+* Scalpel
+* Flame source
+* 70% EtOH
+* 10% bleach
+* Sterile ddH2O (3 tubes for rinsing)
+
+## Explant transfer
+
+* Excise piece of tissue larger than needed and surface sterilized
+  * 30 seconds in 70% EtOH
+  * 20 minutes in 10% bleach
+  * Rinse 3 times in sterile ddH2O (~15 seconds each)
+* sterilize forceps and scalpel with Flame
+* on a sterile surface further dissect the tissue until you have the region of interest isolated
+* Using forceps 'plant' the tissue into media, cover, and place into growth chamber.
