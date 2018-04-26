@@ -57,10 +57,10 @@ Pour into sterile magenta boxes
 
 ## Explant transfer
 
-* Excise piece of tissue larger than needed and surface sterilized
+* Excise piece of tissue larger than needed (can contain multiple internodes) and surface sterilized
   * 30 seconds in 70% EtOH
-  * 20 minutes in 10% bleach
+  * 10 minutes in 10% bleach
   * Rinse 3 times in sterile ddH2O (~15 seconds each)
 * sterilize forceps and scalpel with Flame
-* on a sterile surface further dissect the tissue until you have the region of interest isolated
+* on a sterile surface in the flow hood further dissect tissue into individual internode explants
 * Using forceps 'plant' the tissue into media, cover, and place into growth chamber.
