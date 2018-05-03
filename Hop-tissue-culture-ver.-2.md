@@ -24,7 +24,7 @@
 
   ``` MS salts (phylotech M519) supplemented with 0.57 um Indole-3-acetic acid (IAA), 2.22 uM Benzylaminopurine (BA), 3% sucrose (w/v), and 0.7% agar (w/v) -- adjusted to 5.8ph  ```
 
-  * Pour into sterile round bottom tubes
+  * Pour 4mL into each sterile round bottom tube
 
 * Stage two media for shoot/node multiplication (after shoots appear from stage one) -- can be repeated
 
