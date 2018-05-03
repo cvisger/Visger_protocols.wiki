@@ -18,19 +18,19 @@
 
 ## Supplies
 
-### Tissue culture media (based on Roy et al., 2001) -- hormones should be filter sterilized and added after autoclaving.
+### Tissue culture media (based on Roy et al., 2001 - and media volumes based on Tisserat and Silman, 2000) -- hormones should be filter sterilized and added after autoclaving.
 
 * Stage one media for establishing explants
 
   ``` MS salts (phylotech M519) supplemented with 0.57 um Indole-3-acetic acid (IAA), 2.22 uM Benzylaminopurine (BA), 3% sucrose (w/v), and 0.7% agar (w/v) -- adjusted to 5.8ph  ```
 
-  * Pour 4mL into each sterile round bottom tube
+  * Pour 5.5mL into each sterile round bottom tube
 
 * Stage two media for shoot/node multiplication (after shoots appear from stage one) -- can be repeated
 
   ```MS salts (phylotech M519) supplemented with 0.57 uM IAA, 2.27 uM Thidiazuron (TDZ), 3% sucrose (w/v), and 0.7% agar (w/v) -- adjusted to 5.8ph```
 
-  * Pour into sterile magenta boxes
+  * Pour 50mL into each sterile magenta box
 
 * Stage three media elongation (2-3 weeks prior to rooting)
 
