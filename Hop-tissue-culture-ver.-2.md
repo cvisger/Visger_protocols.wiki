@@ -20,9 +20,17 @@
 
 ### Tissue culture media (based on Roy et al., 2001 - and media volumes based on Tisserat and Silman, 2000) -- hormones should be filter sterilized and added after autoclaving.
 
-* Stage one media for establishing explants
+#### Stage one media for establishing explants
 
   ``` MS salts (phylotech M519) supplemented with 0.57 um Indole-3-acetic acid (IAA), 2.22 uM Benzylaminopurine (BA), 3% sucrose (w/v), and 0.7% agar (w/v) -- adjusted to 5.8ph  ```
+#### Recipe
+#### End Requirements:
+* 24 tubes with 5.5 mL of media each (150 mL batch)
+* Indole-3-acetic acid: 0.57 µM
+* 6-benzylaminopurine: 2.22 µM
+* sucrose: 3% w/v
+* Bacto-agar: 0.7% w/v
+* pH: 5.8
 
   * Pour 5.5mL into each sterile round bottom tube
 
@@ -64,3 +72,5 @@ Pour into sterile magenta boxes
 * sterilize forceps and scalpel with Flame
 * on a sterile surface in the flow hood further dissect tissue into individual internode explants
 * Using forceps 'plant' the tissue into media, cover, and place into growth chamber.
+
+
