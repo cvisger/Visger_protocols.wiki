@@ -41,23 +41,23 @@ Notes:
 these proportions yield a pH of around 9.5 prior to adjustment
 the media had a small amount of white precipitate when removed from the autoclave, but it went right back into solution with gentle stirring
 
-* Stage two media for shoot/node multiplication (after shoots appear from stage one) -- can be repeated
+#### Stage two media for shoot/node multiplication (after shoots appear from stage one) -- can be repeated
 
   ```MS salts (phylotech M519) supplemented with 0.57 uM IAA, 2.27 uM Thidiazuron (TDZ), 3% sucrose (w/v), and 0.7% agar (w/v) -- adjusted to 5.8ph```
 
   * Pour 50mL into each sterile magenta box
 
-* Stage three media elongation (2-3 weeks prior to rooting)
+#### Stage three media elongation (2-3 weeks prior to rooting)
 
   ```MS salts (phylotech M519) supplemented with 2% sucrose (w/v), and 0.7 agar (w/v) -- adjusted to 5.8ph```
 Pour into sterile magenta boxes
 
-* Stage four media Rooting 
+#### Stage four media Rooting 
 
   ```Half strength MS salts (phylotech M519) supplemented with 5.71 uM IAA, 4.9 uM Indolebutyric acid (IBA), 2% sucrose (w/v), and 0.7% agar (w/v) -- adjusted to 5.8ph```
   * Pour into sterile magenta boxes
 
-* Media for inducing polyploidy 
+#### Media for inducing polyploidy 
 
   ```liquid MS medium containing 2% glucose and filter-sterilized colchicine at concentration of 0.05%```
 
