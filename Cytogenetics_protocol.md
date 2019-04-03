@@ -1,1 +1,1 @@
-![](Cytogenetics%20Protocols.pdf)
+[[Cytogenetics%20Protocols.pdf|Cytogenetics%20Protocols.pdf]]
