@@ -1,1 +1,1 @@
-[[Cytogenetics protocol|Cytogenetics%20Protocols.pdf]]
+[[Cytogenetics protocol|/Visger_protocols/Cytogenetics%20Protocols.pdf]]
