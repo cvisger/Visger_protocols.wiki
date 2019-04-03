@@ -42,3 +42,14 @@ mess of this and clean it up)
 3. Open the plate and using hooked forceps lightly disturb the agar around the base of the plant. Then *GENTLY* grab the plant under the cotyledons and lift the plant out of the agar.
 4. Place these into a slight divot in whatever dirt medium you are using and *GENTLY* cover the *roots only* with a tiny amount of dirt.
 5. After transplanting DO NOT water heavily from the top until the plant’s stem has grown and changed color or you see a good amount of mature leaves or you will destroy the plant. Only bottom water or mist the plants.
+
+
+# Soil mix
+
+All in gallon measures: 
+1 coconut coir
+1/2 small perlite
+1/2 large perlite
+1 vermiculite
+1/2 promix
+with fertilizer of choice - granular style has been applied to top of soil in recent batches.
