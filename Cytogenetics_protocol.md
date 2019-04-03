@@ -127,7 +127,7 @@ digestion, protein removal and DNA shearing needs to be carried out.
 
 #### Example Genomic DNA Samples............................................................................................
 
-![](/Visger_protocols/cytogenetics_gel_image.png)
+![](https://github.com/cvisger/Visger_protocols/raw/master/cytogenetics_gel_image.png)
 
 ```
 a) 0.5 μg lambda DNA/PstI marker
