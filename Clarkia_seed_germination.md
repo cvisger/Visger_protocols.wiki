@@ -8,6 +8,7 @@ Last updated by Michael Pisias 2Apr19
 3. Shake the tube vigorously or vortex the solution for about 5-20seconds. This ensures that all
 seeds are in contact with GA which is critical for this process.
 4. Incubate at room temperature for ~24 hours. Do NOT refrigerate, cold inactivates GA.
+
 `--- Check to see if there are agar plates prepared for plating ---`
 
 # Agar Plate Preparation (20, 1% Agar Plates)
@@ -31,6 +32,7 @@ mess of this and clean it up)
 
 # Day 3: Move Plates
 1. After 1 week remove the tin foil and place the dish into the growth chamber with the agar facing down
+
 `(Usually good day to start a new GA treatment if you can come in the following day to start new cycle)`
 
 # Day 4 forward: Transplants
