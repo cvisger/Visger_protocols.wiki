@@ -275,7 +275,7 @@ be tested.
 the root with a razor blade. (Thicker roots can be cut into 0.5 mm long pieces to improve
 enzyme digestion).
 
-# insert photo
+![](https://github.com/cvisger/Visger_protocols/raw/master/root_cap_disection.png)
 
 
 - Transfer the dissected root tip to 0.2 ml PCR tube containing 20 μl of enzyme mix (1% pectolyase Y23 and 2% cellulase, in 1× citric buffer).
@@ -298,7 +298,7 @@ onto each slide (see number positions in slide cartoon). Breathing on each slide
 pipetting the suspension helps to increase the humidity, immediately cover box with
 damp Kimwipe to maintain humidity.
 
-# insert photo
+![](https://github.com/cvisger/Visger_protocols/raw/master/cytogenetic_slide.png)
 
 - Incubate slides for 7 - 10 min in the covered humidity chamber.
 - Remove slides from chamber, allow to air dry and check preparations with phase
