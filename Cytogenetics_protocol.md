@@ -1,1 +1,1 @@
-## [Link to cytogenetics pdf](https://docs.google.com/viewer?url=https://github.com/cvisger/Visger_protocols/raw/master/Cytogenetics%20Protocols.pdf)
+[link to cytogenetics protocol](Visger_protocols/Cytogenetics Protocols.pdf       )
